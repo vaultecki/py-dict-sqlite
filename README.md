@@ -1,7 +1,7 @@
-# py-vault-sqlite
+# py-dict-sqlite
 
-wrapper for sqlite to use it as simple store for py dicts
+> [!WARNING]
+> **Learning project only — do not use in production.**
+> This repository is just a learning project and is not intended for production use. Consider an ORM instead (for example SQLAlchemy), or use established alternatives such as `sqlite3` directly, `sqlitedict`, or `shelve`.
 
-This is just a learning repository.
-
-Please don't use it for production. Consider ORM instead
+Wrapper for SQLite to use it as a simple store for Python dicts.
